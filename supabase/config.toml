@@ -1,0 +1,4 @@
+project_id = "desktop-simulator"
+
+[functions.web-proxy]
+verify_jwt = true
