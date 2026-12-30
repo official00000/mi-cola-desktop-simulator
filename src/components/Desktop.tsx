@@ -36,6 +36,7 @@ export function Desktop() {
   const wallpaper = WALLPAPERS.find((w) => w.id === settings.wallpaper) ?? WALLPAPERS[0];
   const isLightTheme = settings.theme === 'light';
   const [customWallpaper, setCustomWallpaper] = useState<string | null>(getCustomWallpaper());
+  const [shortcuts, setShortcuts] = useState<Shortcut[]>(() => getShortcuts());
   const [shortcutOpen, setShortcutOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState('');
